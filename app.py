@@ -245,4 +245,4 @@ with gr.Blocks(theme=gr.themes.Soft(), title="Sessiz Operatör") as demo:
     gr.Markdown("---\n🔒 Tüm anahtarlar sunucuda şifresiz saklanır. Sadece size ait Space'te çalışır.")
 
 if __name__ == "__main__":
-    demo.queue().launch(server_name="0.0.0.0", server_port=8080)
+    demo.queue().launch(server_name="0.0.0.0", server_port=10000)
